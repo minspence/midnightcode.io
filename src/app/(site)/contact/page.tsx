@@ -23,26 +23,31 @@ export default function ContactPage() {
                 Let&#39;s chat
             </h1>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-12 w-full max-w-xl">
-                <div className="flex items-start gap-3">
-                    <PhoneIcon className="h-5 w-5 shrink-0 mt-0.5 text-blue-200" />
-                    <p className="font-mono text-sm text-gray-200">(336) 692-6157</p>
-                </div>
-                <div className="flex items-start gap-3">
-                    <EnvelopeIcon className="h-5 w-5 shrink-0 mt-0.5 text-blue-200" />
-                    <p className="font-mono text-sm text-gray-200">
+            <ul className="mb-12 flex w-full max-w-xl flex-col gap-4 rounded-xl border border-white/10 bg-black/40 p-5 font-mono text-sm text-gray-200">
+                <li className="flex items-start gap-3">
+                    <PhoneIcon className="mt-0.5 h-5 w-5 shrink-0 text-blue-200" />
+                    <a href="tel:+13366926157" className="hover:text-white">
+                        (336) 692-6157
+                    </a>
+                </li>
+                <li className="flex items-start gap-3">
+                    <EnvelopeIcon className="mt-0.5 h-5 w-5 shrink-0 text-blue-200" />
+                    <a
+                        href="mailto:contact@midnightcode.io"
+                        className="min-w-0 break-all hover:text-white"
+                    >
                         contact@midnightcode.io
-                    </p>
-                </div>
-                <div className="flex items-start gap-3">
-                    <MapPinIcon className="h-5 w-5 shrink-0 mt-0.5 text-blue-200" />
-                    <p className="font-mono text-sm text-gray-200">
+                    </a>
+                </li>
+                <li className="flex items-start gap-3">
+                    <MapPinIcon className="mt-0.5 h-5 w-5 shrink-0 text-blue-200" />
+                    <address className="min-w-0 not-italic">
                         500 W 5th Street Suite 800,
                         <br />
                         Winston-Salem, NC, USA
-                    </p>
-                </div>
-            </div>
+                    </address>
+                </li>
+            </ul>
 
             <Contact />
         </div>
