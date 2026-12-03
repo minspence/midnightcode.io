@@ -8,7 +8,7 @@ import { useState } from "react";
 const navLinks = [
     {name: "Home", href: "/"},
     {name: "Projects", href: "/projects"},
-    {name: "Blog", href: "https://late-night-code.midnightcode.io"},
+    {name: "Blog", href: "https://latenightcode.midnightcode.io"},
     {name: "About", href: "/about"},
     {name: "Contact", href: "/contact"},
 ]
